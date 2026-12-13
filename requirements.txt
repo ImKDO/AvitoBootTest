@@ -1,0 +1,5 @@
+-r requirements-replay.txt
+torch>=2.4
+catboost>=1.2.7
+transformers>=4.45,<6
+tqdm>=4.66
